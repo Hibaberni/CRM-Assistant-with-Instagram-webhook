@@ -1,0 +1,7 @@
+PS C:\Users\Admin> docker stop sma-n8n
+sma-n8n
+PS C:\Users\Admin> docker rm sma-n8n
+sma-n8n
+PS C:\Users\Admin> docker run -d --name sma-n8n --add-host=host.docker.internal:host-gateway -p 5678:5678 -v sma_enseignement_primaire_n8n_data:/home/node/.n8n -e N8N_SECURE_COOKIE=false docker.n8n.io/n8nio/n8n:1.120.0
+9f9d34e8585741e45668c32a2d8747f831236a41c7b5360e0501b69c090f75c5
+PS C:\Users\Admin>
